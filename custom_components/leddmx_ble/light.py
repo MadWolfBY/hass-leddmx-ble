@@ -83,7 +83,7 @@ class LedDmxLight(LightEntity, RestoreEntity):
             )
             if not ble_device:
                 raise HomeAssistantError(
-                    f"Устройство {self._address} недоступно по Bluetooth"
+                    f"Device {self._address} is unavailable via Bluetooth"
                 )
             client = await establish_connection(
                 BleakClient, ble_device, self._address
