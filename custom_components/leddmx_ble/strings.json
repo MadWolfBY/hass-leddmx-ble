@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Добавить гирлянду LEDDMX-03",
+        "description": "Выберите найденную гирлянду или введите её MAC-адрес (например, 41:42:7D:AC:9F:76).",
+        "data": {
+          "address": "Устройство / MAC-адрес"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Найдена гирлянда LEDDMX-03",
+        "description": "Добавить устройство {name} в Home Assistant?"
+      }
+    },
+    "abort": {
+      "already_configured": "Это устройство уже добавлено."
+    }
+  }
+}

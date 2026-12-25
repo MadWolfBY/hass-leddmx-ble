@@ -1,0 +1,16 @@
+{
+  "domain": "leddmx_ble",
+  "name": "LEDDMX-03 BLE",
+  "codeowners": ["@custom"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com",
+  "iot_class": "local_push",
+  "requirements": ["bleak-retry-connector>=3.5.0"],
+  "version": "1.0.0",
+  "bluetooth": [
+    {
+      "local_name": "LEDDMX-*"
+    }
+  ]
+}
